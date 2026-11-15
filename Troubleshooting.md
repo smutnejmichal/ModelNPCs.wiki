@@ -45,7 +45,7 @@ Keep `force-load-chunk: true`.
 A misspelled value (for example a mode name) falls back to the default and prints a warning with the allowed values. Broken YAML or text where a number belongs can prevent the file from loading; the console shows the reason. If a file gets too messy, delete it and the plugin recreates it with defaults.
 
 ## Still stuck?
-Contact **[YOUR SUPPORT CONTACT]** and include:
+Contact **xxxx** and include:
 - the console output from startup,
 - your `npcs.yml` (remove your license key),
 - the output of `/modelnpcs status`,
