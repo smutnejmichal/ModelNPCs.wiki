@@ -35,7 +35,7 @@ Arguments are separated by `;` where a type takes several. Lines run from top to
 | `[message]` | text (MiniMessage) | `[message] <green>Hello %player%!` |
 | `[actionbar]` | text | `[actionbar] <gray>Right click to talk` |
 | `[title]` | `title;subtitle;fadeIn;stay;fadeOut` (ticks) | `[title] <gold>Welcome;<gray>to the server;10;40;10` |
-| `[sound]` | `id;volume;pitch` | `[sound] entity.player.levelup;1;1` |
+| `[sound]` | `id;volume;pitch;category` (category optional) | `[sound] entity.player.levelup;1;1` |
 | `[connect]` | server name | `[connect] lobby2` |
 | `[teleport]` | `world;x;y;z[;yaw;pitch]` | `[teleport] world;100;64;200;90;0` |
 | `[permission]` | permission node | `[permission] vip.use` |
@@ -68,7 +68,13 @@ Sends the player to another server of your network through the BungeeCord messag
 
 ### `[sound]`
 
-Use **vanilla sound ids** such as `entity.player.levelup` or `block.note_block.bell`.
+The `id` can be a **vanilla sound** (`entity.player.levelup`, `block.note_block.bell`) or a **custom sound from your resource pack** (`mypack:npc.hello`).
+
+The optional 4th value is the sound category, which decides which volume slider in the player's settings controls it: `MASTER` (default), `MUSIC`, `RECORDS`, `WEATHER`, `BLOCKS`, `HOSTILE`, `NEUTRAL`, `PLAYERS`, `AMBIENT`, `VOICE`. An unknown name falls back to `MASTER`.
+
+```yaml
+- "[sound] mypack:npc.hello;1;1;VOICE"
+```
 
 ## Good to know
 
