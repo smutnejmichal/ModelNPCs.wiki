@@ -13,6 +13,10 @@ backend-priority:
   - BETTERMODEL
   - MODELENGINE
 
+updates:
+  enabled: true
+  notify-admins: true
+
 startup:
   banner: true
   model-wait-seconds: 15
@@ -35,6 +39,8 @@ debug: false
 | `license.key` | - | Your license key. |
 | `backend` | `AUTO` | `AUTO`, `BETTERMODEL` or `MODELENGINE`. `AUTO` picks the first installed engine from `backend-priority`. |
 | `backend-priority` | BetterModel, ModelEngine | Order used by `AUTO`. |
+| `updates.enabled` | `true` | Checks for a newer plugin version at startup and every 12 hours. It only tells you (one console line), it never downloads or changes anything. Only the plugin name is sent to the license server. |
+| `updates.notify-admins` | `true` | Also tells players with the `modelnpcs.admin` permission when they join. |
 | `startup.banner` | `true` | Colorful banner and summary box in the console. |
 | `startup.model-wait-seconds` | `15` | After startup the plugin waits up to this long for the model engine to load the models you use. |
 | `performance.*` | see above | See [Performance](Performance). |
