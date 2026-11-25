@@ -39,4 +39,4 @@ If the license becomes invalid while the server is running, the NPCs disappear a
 
 ## Renewing, extra slots, moving servers
 
-Contact ****.
+Contact via **[Discord](https://discord.com/users/670268804034723843)**.
