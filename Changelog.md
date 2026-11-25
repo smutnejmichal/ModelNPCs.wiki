@@ -12,3 +12,6 @@ First release.
 - Range-based visibility and batched processing for large servers
 - English and Czech language files, Okaeri-based configuration
 - `/modelnpcs` commands including `debug`
+- Custom resource-pack sounds with sound categories for `[sound]` and `hover.sound`
+- Update checker: console notice (and a message to admins on join) when a newer version is released
+- Console summary on shutdown (models removed, clicks, hovers, uptime)
