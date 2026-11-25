@@ -96,7 +96,7 @@ Use **`/modelnpcs debug <id>`** to see both boxes as particles (sparkles = hover
 | `hover.range` | `8.0` | Maximum distance from which hovering works. |
 | `hover.box.x / y / z` | `1.2 / 2.0 / 1.2` | Hover box size (width, height, depth). |
 | `hover.box.offset-y` | `0.0` | Move the hover box up or down. |
-| `hover.sound` | bell | `id;volume;pitch` using a vanilla sound id. Empty means no sound. |
+| `hover.sound` | bell | `id;volume;pitch;category` (category optional). Vanilla id or a custom one from your resource pack (`mypack:npc.hello`). Empty means no sound. |
 | `click.enabled` | `true` | Whether the NPC can be clicked. |
 | `click.cooldown-ticks` | `10` | Minimum pause between clicks of one player (20 ticks = 1 second). |
 | `click.width / height / offset-y` | `1.2 / 2.0 / 0.0` | Click zone size and vertical offset. |
