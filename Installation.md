@@ -12,6 +12,12 @@
 
 The plugin does not use NMS, so one jar works across Minecraft versions supported by your model engine.
 
+## Compatibility
+
+Each release is tested on the Minecraft versions and model engines named in its [Changelog](Changelog) entry. Other versions may work, but are not supported.
+
+A few features depend on Paper events that older or newer servers may not have. If one is missing, the plugin still starts and the console shows a warning (for example, left-click actions would not run while right-click keeps working).
+
 ## First start
 
 1. Put `ModelNPCs.jar` into `plugins/` (together with BetterModel or ModelEngine).
